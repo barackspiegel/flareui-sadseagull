@@ -15,6 +15,27 @@ Details on my personal UI setup in World of Warcraft: Forever, built for an ultr
 - [Credits](#credits)
 - [License](#license)
 
+## Immersion-First Design
+ 
+This UI is built for maximum immersion in Forever's world. It does this mainly by fading out most of the interface depending on the situation, so the screen stays clear unless you need something.
+ 
+The minimap, micro menu, and buffs are **always visible**. Everything else fades out and returns when it's relevant:
+ 
+| Element | Visible when |
+| --- | --- |
+| Action bars | In combat, or when you have an attackable target |
+| Unit frames | In combat, when you have an attackable target, or when you're missing health |
+| Chat | You have new messages, or you're in combat |
+| Threat and damage meter (combined) | In combat, or when in an instance or battleground |
+| Cooldown manager | In combat |
+| Quest tracker and XP bar | You're not in a capital city |
+ 
+Any element that can fade out can be seen immediately by **mousing over** it.
+ 
+Elements that fade out and aren't directly related to combat do so gradually, fading out and back in smoothly instead of sharply popping in and out. They also have a short delay before the fadeout begins.
+ 
+Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui), these settings encourage a slower-paced, more traditional RPG way of playing WoW.
+
 ## Requirements
  
 | Setting | Value |

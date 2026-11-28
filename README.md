@@ -1,2 +1,121 @@
-# flareui-sadseagull
-My World of Warcraft: Forever user interface that primarily uses FlareUI by Malkkav
+# SadSeagull's UI
+Details on my personal UI setup in World of Warcraft: Forever, built for an ultrawide monitor.
+ 
+![Hero](screenshots/hero.jpg)
+ 
+## Table of Contents
+ 
+- [Requirements](#requirements)
+- [Addon List](#addon-list)
+- [Installation](#installation)
+- [Blizzard UI Layout](#blizzard-ui-layout)
+- [FlareUI Profile](#flareui-profile)
+- [Screenshots](#screenshots)
+- [Updating](#updating)
+- [Credits](#credits)
+- [License](#license)
+
+## Requirements
+ 
+| Setting | Value |
+| --- | --- |
+| **Resolution** | 3440 x 1440 (21:9 ultrawide) |
+| **UI Scale** | 65% |
+| **Primary class** | Warrior |
+ 
+> **Class note:** This UI is primarily configured for the **Warrior** class. The cooldown manager will need to be configured for other classes.
+ 
+> This UI is designed around 3440 x 1440. On other resolutions or aspect ratios, frame positions will likely need adjusting.
+ 
+## Addon List
+ 
+| Addon | Purpose |
+| --- | --- |
+| [**FlareUI**](https://www.curseforge.com/wow/addons/flareui) | **Main UI addon** (profile must be named `Default`) |
+| [Auctionator](https://www.curseforge.com/wow/addons/auctionator) | Auction house improvements and item price tracking |
+| [CozyFire](https://www.curseforge.com/wow/addons/cozyfire) | Marks campfires on the map and adds tooltips for the buffs they give |
+| [Forever World Map](https://www.curseforge.com/wow/addons/forever-simple-world-map) | Improved world map |
+| [SharedMedia Additional Fonts](https://www.curseforge.com/wow/addons/shared-media-additional-fonts) | Adds additional fonts for use by other addons |
+| [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) | Dynamic camera settings and situations |
+| [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui) | Quest and NPC dialogue window |
+| [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal) | Dungeon quests, bosses, and loot reference |
+| [Forever Leveling BiS](https://www.curseforge.com/wow/addons/forever-leveling-bis) | Best-in-slot gear suggestions while leveling |
+| [Spoken](https://www.curseforge.com/wow/addons/spoken) | Voiced quest dialogue, gossip, zone lore, and books |
+| [What's Training?](https://www.curseforge.com/wow/addons/whats-training) | Shows which abilities are available at your class trainer |
+ 
+## Installation
+ 
+1. **Install all addons** from the [Addon List](#addon-list) above. You can use an addon manager such as [WoWUp](https://wowup.io/), or install them manually into your `Interface/AddOns/` folder.
+2. **Import the Blizzard Edit Mode layout** (see [Blizzard UI Layout](#blizzard-ui-layout)).
+3. **Import the FlareUI profile** (see [FlareUI Profile](#flareui-profile)).
+ 
+The Blizzard Edit Mode layout used by this setup is titled **`Main`**.
+ 
+The layout string is stored in this repository: [`blizzard-edit-mode-layout.txt`](blizzard-edit-mode-layout.txt).
+ 
+To import it:
+ 
+1. Open the file and copy its entire contents.
+2. Open the game menu (`Esc`) and choose **Edit Mode**.
+3. Open the layout dropdown and choose **Import**.
+4. Paste the string and name the layout exactly `Main` (case sensitive).
+If you'd rather keep your existing layout, you can **rename it to `Main`** instead, but its frame positions won't match the screenshots.
+ 
+## FlareUI Profile
+ 
+[FlareUI](https://www.curseforge.com/wow/addons/flareui) is the main addon that drives this UI. The FlareUI profile used by this setup is titled **`Default`**.
+ 
+The profile string is stored in this repository: [`flareui-profile.txt`](flareui-profile.txt).
+ 
+To import it:
+ 
+1. Open the file and copy its entire contents.
+2. Open the FlareUI settings (_TODO: slash command or menu path, e.g. `/flareui`_).
+3. Go to the profiles section (_TODO: exact menu name_) and choose **Import**.
+4. Paste the string and name the profile exactly `Default` (case sensitive).
+If you already have a profile, you can **rename it to `Default`** instead, but your settings won't match this setup.
+ 
+> If the profile name doesn't match, FlareUI may not load these settings and could fall back to its own defaults.
+ 
+## Screenshots
+
+### Out of Combat / Open World
+ 
+![Open World](screenshots/open-world.jpg)
+ 
+### Combat
+ 
+![Combat](screenshots/combat.jpg)
+
+### City Interior
+ 
+![City Interior](screenshots/city-interior.jpg)
+
+### Town / Rest Area
+ 
+![Town](screenshots/town.jpg)
+
+### Dialogue
+ 
+![Dialogue](screenshots/dialogue.jpg)
+
+### Edit Mode
+ 
+![Edit Mode](screenshots/edit-mode.jpg)
+ 
+## Updating
+ 
+When this repository is updated, re-import the latest Edit Mode layout and FlareUI profile strings from the text files in this repository. Importing over an existing profile will overwrite your changes, so export your current profiles first if you want to keep them.
+ 
+## Credits
+ 
+Thanks to the authors of the addons listed above.
+ 
+## License
+ 
+Released under the [MIT License](LICENSE).
+ 
+---
+ 
+*This repository is not affiliated with or endorsed by Blizzard Entertainment.*
+ 

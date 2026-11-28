@@ -70,8 +70,8 @@ The profile string is stored in this repository: [`flareui-profile.txt`](flareui
 To import it:
  
 1. Open the file and copy its entire contents.
-2. Open the FlareUI settings (_TODO: slash command or menu path, e.g. `/flareui`_).
-3. Go to the profiles section (_TODO: exact menu name_) and choose **Import**.
+2. Open the FlareUI settings `/fui`).
+3. Go to the profiles section and click **Import**.
 4. Paste the string and name the profile exactly `Default` (case sensitive).
 If you already have a profile, you can **rename it to `Default`** instead, but your settings won't match this setup.
  

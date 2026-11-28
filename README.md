@@ -99,6 +99,10 @@ If you already have a profile, you can **rename it to `Default`** instead, but y
  
 ![Town](screenshots/town.jpg)
 
+### Camping
+ 
+![Camping](screenshots/camping.jpg)
+
 ### Dialogue
  
 ![Dialogue](screenshots/dialogue.jpg)

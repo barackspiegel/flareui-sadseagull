@@ -48,7 +48,9 @@ Details on my personal UI setup in World of Warcraft: Forever, built for an ultr
 1. **Install all addons** from the [Addon List](#addon-list) above. You can use an addon manager such as [WoWUp](https://wowup.io/), or install them manually into your `Interface/AddOns/` folder.
 2. **Import the Blizzard Edit Mode layout** (see [Blizzard UI Layout](#blizzard-ui-layout)).
 3. **Import the FlareUI profile** (see [FlareUI Profile](#flareui-profile)).
- 
+
+## Blizzard UI Layout
+
 The Blizzard Edit Mode layout used by this setup is titled **`Main`**.
  
 The layout string is stored in this repository: [`blizzard-edit-mode-layout.txt`](blizzard-edit-mode-layout.txt).
@@ -59,6 +61,7 @@ To import it:
 2. Open the game menu (`Esc`) and choose **Edit Mode**.
 3. Open the layout dropdown and choose **Import**.
 4. Paste the string and name the layout exactly `Main` (case sensitive).
+
 If you'd rather keep your existing layout, you can **rename it to `Main`** instead, but its frame positions won't match the screenshots.
  
 ## FlareUI Profile
@@ -70,9 +73,10 @@ The profile string is stored in this repository: [`flareui-profile.txt`](flareui
 To import it:
  
 1. Open the file and copy its entire contents.
-2. Open the FlareUI settings `/fui`).
+2. Open the FlareUI settings (`/fui`).
 3. Go to the profiles section and click **Import**.
 4. Paste the string and name the profile exactly `Default` (case sensitive).
+
 If you already have a profile, you can **rename it to `Default`** instead, but your settings won't match this setup.
  
 > If the profile name doesn't match, FlareUI may not load these settings and could fall back to its own defaults.
@@ -118,4 +122,3 @@ Released under the [MIT License](LICENSE).
 ---
  
 *This repository is not affiliated with or endorsed by Blizzard Entertainment.*
- 

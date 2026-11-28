@@ -1,7 +1,7 @@
 # SadSeagull's UI
 Details on my personal UI setup in World of Warcraft: Forever, built for an ultrawide monitor.
  
-![Hero](screenshots/hero.jpg)
+![Hero](screenshots/hero.png)
  
 ## Table of Contents
  
@@ -106,31 +106,31 @@ If you already have a profile, you can **rename it to `Default`** instead, but y
 
 ### Out of Combat / Open World
  
-![Open World](screenshots/open-world.jpg)
+![Open World](screenshots/open-world.png)
  
 ### Combat
  
-![Combat](screenshots/combat.jpg)
+![Combat](screenshots/combat.png)
 
 ### City Interior
  
-![City Interior](screenshots/city-interior.jpg)
+![City Interior](screenshots/city-interior.png)
 
 ### Town / Rest Area
  
-![Town](screenshots/town.jpg)
+![Town](screenshots/town.png)
 
 ### Camping
  
-![Camping](screenshots/camping.jpg)
+![Camping](screenshots/camping.png)
 
 ### Dialogue
  
-![Dialogue](screenshots/dialogue.jpg)
+![Dialogue](screenshots/dialogue.png)
 
 ### Edit Mode
  
-![Edit Mode](screenshots/edit-mode.jpg)
+![Edit Mode](screenshots/edit-mode.png)
  
 ## Updating
  

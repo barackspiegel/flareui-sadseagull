@@ -1,7 +1,7 @@
 # SadSeagull's UI
 Details on my personal UI setup in World of Warcraft: Forever, built for an ultrawide monitor.
  
-![Hero](screenshots/hero.png)
+![Hero](screenshots/hero.jpg)
  
 ## Table of Contents
  

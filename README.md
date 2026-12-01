@@ -41,12 +41,11 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
  
 | Setting | Value |
 | --- | --- |
-| **Resolutions** | 3440 x 1440 (21:9 ultrawide) or 2560 x 1440 (16:9) |
+| **Resolutions** | `3440 x 1440, `2560 x 1440`, and `1920 x 1080` |
 | **Primary class** | Warrior |
- 
+
+> This UI is designed around the resolutions listed above and uses the `Pixel Perfect` UI scale setting in FlareUI. On other resolutions or aspect ratios, frame positions will likely need adjusting.
 > **Class note:** This UI is primarily configured for the **Warrior** class. The cooldown manager will need to be configured for other classes.
- 
-> This UI is designed around the `3440 x 1440` and `2560 x 1440` resolutions and uses the `Pixel Perfect` UI scale setting in FlareUI. On other resolutions or aspect ratios, frame positions will likely need adjusting.
  
 ## Addon List
  
@@ -74,10 +73,11 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
 
 The Blizzard Edit Mode layout used by this setup is titled according to its resolution.
  
-The layout string is stored in this repository: 
+The layout strings are stored in this repository: 
 
 - 3440 x 1440: [`blizzard-edit-mode-layout.txt`](blizzard-edit-mode-layout.txt).
 - 2560 x 1440: [`blizzard-edit-mode-layout-2560x1440.txt`](blizzard-edit-mode-layout-2560x1440.txt).
+- 1920 x 1080: [`blizzard-edit-mode-layout-1920x1080.txt`](blizzard-edit-mode-layout-1920x1080.txt).
  
 To import it:
  
@@ -87,6 +87,7 @@ To import it:
 4. Paste the string and name the layout exactly according to your resolution (case sensitive):
 - 3440 x 1440: `SadSeagull - 3440x1440`.
 - 2560 x 1440: `SadSeagull - 2560x1440`.
+- 1920 x 1080: `SadSeagull - 1920x1080`.
 
 If you'd rather keep your existing layout, you can **rename it** to one of the above instead, but its frame positions won't match the screenshots.
  

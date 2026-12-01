@@ -45,7 +45,7 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
  
 > **Class note:** This UI is primarily configured for the **Warrior** class. The cooldown manager will need to be configured for other classes.
  
-> This UI is designed around 3440 x 1440. On other resolutions or aspect ratios, frame positions will likely need adjusting.
+> This UI is designed around 3440 x 1440 and uses the `Pixel Perfect` UI scale setting in FlareUI. On other resolutions or aspect ratios, frame positions will likely need adjusting.
  
 ## Addon List
  

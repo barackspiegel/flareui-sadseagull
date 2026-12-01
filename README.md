@@ -117,7 +117,7 @@ To import my DynamicCam settings:
 
 ## Screenshots 
 
-## (3440 x 1440)
+### (3440 x 1440)
 
 ### Out of Combat / Open World
  
@@ -147,7 +147,7 @@ To import my DynamicCam settings:
  
 ![Edit Mode](screenshots/edit-mode.png)
 
-## (2560 x 1440)
+### (2560 x 1440)
 
 ### Town / Rest Area
  

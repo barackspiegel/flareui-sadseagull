@@ -41,7 +41,6 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
 | Setting | Value |
 | --- | --- |
 | **Resolution** | 3440 x 1440 (21:9 ultrawide) |
-| **UI Scale** | 65% |
 | **Primary class** | Warrior |
  
 > **Class note:** This UI is primarily configured for the **Warrior** class. The cooldown manager will need to be configured for other classes.
@@ -81,9 +80,9 @@ To import it:
 1. Open the file and copy its entire contents.
 2. Open the game menu (`Esc`) and choose **Edit Mode**.
 3. Open the layout dropdown and choose **Import**.
-4. Paste the string and name the layout exactly `Main` (case sensitive).
+4. Paste the string and name the layout exactly `SadSeagull - 3440x1440` (case sensitive).
 
-If you'd rather keep your existing layout, you can **rename it to `Main`** instead, but its frame positions won't match the screenshots.
+If you'd rather keep your existing layout, you can **rename it to `SadSeagull - 3440x1440`** instead, but its frame positions won't match the screenshots.
  
 ## FlareUI Profile
  
@@ -96,9 +95,9 @@ To import it:
 1. Open the file and copy its entire contents.
 2. Open the FlareUI settings (`/fui`).
 3. Go to the profiles section and click **Import**.
-4. Paste the string and name the profile exactly `Default` (case sensitive).
+4. Paste the string and name the profile exactly `SadSeagull` (case sensitive).
 
-If you already have a profile, you can **rename it to `Default`** instead, but your settings won't match this setup.
+If you already have a profile, you can **rename it to `SadSeagull`** instead, but your settings won't match this setup.
  
 > If the profile name doesn't match, FlareUI may not load these settings and could fall back to its own defaults.
  

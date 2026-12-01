@@ -10,6 +10,7 @@ Details on my personal UI setup in World of Warcraft: Forever, built for maximum
 - [Installation](#installation)
 - [Blizzard UI Layout](#blizzard-ui-layout)
 - [FlareUI Profile](#flareui-profile)
+- [DynamicCam Profile](#dynamiccam-profile)
 - [Screenshots](#screenshots)
 - [Updating](#updating)
 - [Credits](#credits)
@@ -105,8 +106,18 @@ To import it:
 If you already have a profile, you can **rename it to `SadSeagull`** instead, but your settings won't match this setup.
  
 > If the profile name doesn't match, FlareUI may not load these settings and could fall back to its own defaults.
- 
-## Screenshots (3440 x 1440)
+
+## DynamicCam Profile
+
+To import my DynamicCam settings:
+
+1. Download the [`DynamicCam.lua`](DynamicCam.lua) file from this repository.
+2. Edit line 14 and replace `YOUR_CHARACTER_NAME` with the name of your character.
+3. Save the changes and then place the file in the `World of Warcraft\_forever_\WTF\Account\<ACCOUNT NAME>\SavedVariables\` directory.
+
+## Screenshots 
+
+### (3440 x 1440)
 
 ### Out of Combat / Open World
  
@@ -136,7 +147,7 @@ If you already have a profile, you can **rename it to `SadSeagull`** instead, bu
  
 ![Edit Mode](screenshots/edit-mode.png)
 
-## Screenshots (2560 x 1440)
+### (2560 x 1440)
 
 ### Town / Rest Area
  

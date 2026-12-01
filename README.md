@@ -1,5 +1,5 @@
 # SadSeagull's UI
-Details on my personal UI setup in World of Warcraft: Forever, built for an ultrawide monitor.
+Details on my personal UI setup in World of Warcraft: Forever, built for maximum immersion and ease of use.
  
 ![Hero](screenshots/hero.png)
  
@@ -40,12 +40,12 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
  
 | Setting | Value |
 | --- | --- |
-| **Resolution** | 3440 x 1440 (21:9 ultrawide) |
+| **Resolutions** | 3440 x 1440 (21:9 ultrawide) or 2560 x 1440 (16:9) |
 | **Primary class** | Warrior |
  
 > **Class note:** This UI is primarily configured for the **Warrior** class. The cooldown manager will need to be configured for other classes.
  
-> This UI is designed around 3440 x 1440 and uses the `Pixel Perfect` UI scale setting in FlareUI. On other resolutions or aspect ratios, frame positions will likely need adjusting.
+> This UI is designed around the `3440 x 1440` and `2560 x 1440` resolutions and uses the `Pixel Perfect` UI scale setting in FlareUI. On other resolutions or aspect ratios, frame positions will likely need adjusting.
  
 ## Addon List
  
@@ -71,18 +71,23 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
 
 ## Blizzard UI Layout
 
-The Blizzard Edit Mode layout used by this setup is titled **`Main`**.
+The Blizzard Edit Mode layout used by this setup is titled according to its resolution.
  
-The layout string is stored in this repository: [`blizzard-edit-mode-layout.txt`](blizzard-edit-mode-layout.txt).
+The layout string is stored in this repository: 
+
+- 3440 x 1440: [`blizzard-edit-mode-layout.txt`](blizzard-edit-mode-layout.txt).
+- 2560 x 1440: [`blizzard-edit-mode-layout-2560x1440.txt`](blizzard-edit-mode-layout-2560x1440.txt).
  
 To import it:
  
 1. Open the file and copy its entire contents.
 2. Open the game menu (`Esc`) and choose **Edit Mode**.
 3. Open the layout dropdown and choose **Import**.
-4. Paste the string and name the layout exactly `SadSeagull - 3440x1440` (case sensitive).
+4. Paste the string and name the layout exactly according to your resolution (case sensitive):
+- 3440 x 1440: `SadSeagull - 3440x1440`.
+- 2560 x 1440: `SadSeagull - 2560x1440`.
 
-If you'd rather keep your existing layout, you can **rename it to `SadSeagull - 3440x1440`** instead, but its frame positions won't match the screenshots.
+If you'd rather keep your existing layout, you can **rename it** to one of the above instead, but its frame positions won't match the screenshots.
  
 ## FlareUI Profile
  
@@ -101,7 +106,7 @@ If you already have a profile, you can **rename it to `SadSeagull`** instead, bu
  
 > If the profile name doesn't match, FlareUI may not load these settings and could fall back to its own defaults.
  
-## Screenshots
+## Screenshots (3440 x 1440)
 
 ### Out of Combat / Open World
  

@@ -135,6 +135,16 @@ If you already have a profile, you can **rename it to `SadSeagull`** instead, bu
 ### Edit Mode
  
 ![Edit Mode](screenshots/edit-mode.png)
+
+## Screenshots (2560 x 1440)
+
+### Town / Rest Area
+ 
+![Town](screenshots/town-2560.png)
+
+### Edit Mode
+ 
+![Edit Mode](screenshots/edit-mode-2560.png)
  
 ## Updating
  

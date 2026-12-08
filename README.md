@@ -1,7 +1,7 @@
 # SadSeagull's UI
 Details on my personal UI setup in World of Warcraft: Forever, built for maximum immersion and ease of use.
  
-![Hero](screenshots/hero.png)
+![Hero](/screenshots/3440x1440/hero-3440.png)
  
 ## Table of Contents
  
@@ -129,49 +129,49 @@ When this repository is updated, re-import the latest Edit Mode layout and Flare
 
 ### Out of Combat / Open World
  
-![Open World](screenshots/open-world.png)
+![Open World](/screenshots/3440x1440/open-world-3440.png)
  
 ### Combat
  
-![Combat](screenshots/combat.png)
+![Combat](/screenshots/3440x1440/combat-3440.png)
 
 ### City Interior
  
-![City Interior](screenshots/city-interior.png)
+![City Interior](/screenshots/3440x1440/city-interior-3440.png)
 
 ### Town / Rest Area
  
-![Town](screenshots/town.png)
+![Town](/screenshots/3440x1440/town-3440.png)
 
 ### Camping
  
-![Camping](screenshots/camping.png)
+![Camping](/screenshots/3440x1440/camping-3440.png)
 
 ### Dialogue
  
-![Dialogue](screenshots/dialogue.png)
+![Dialogue](/screenshots/3440x1440/dialogue-3440.png)
 
 ### Edit Mode
  
-![Edit Mode](screenshots/edit-mode.png)
+![Edit Mode](/screenshots/3440x1440/edit-mode-3440.png)
 
 ### (2560 x 1440)
 
 ### Out of Combat / Open World
  
-![Town](screenshots/open-world-2560.png)
+![Town](/screenshots/2560x1440/open-world-2560.png)
 
 ### Combat
  
-![Combat](screenshots/combat-2560.png)
+![Combat](/screenshots/2560x1440/combat-2560.png)
 
 ### Town / Rest Area
  
-![Town](screenshots/town-2560.png)
+![Town](/screenshots/2560x1440/town-2560.png)
 
 ### Edit Mode
  
-![Edit Mode](screenshots/edit-mode-2560.png)
+![Edit Mode](/screenshots/2560x1440/edit-mode-2560.png)
  
 ## Credits
  

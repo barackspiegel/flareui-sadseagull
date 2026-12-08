@@ -95,11 +95,14 @@ If you'd rather keep your existing layout, you can **rename it** to one of the a
  
 [FlareUI](https://www.curseforge.com/wow/addons/flareui) is the main addon that drives this UI. The FlareUI profile used by this setup is titled **`Default`**.
  
-The profile string is stored in this repository: [`flareui-profile.txt`](flareui-profile.txt).
+The profile strings are stored in this repository for each resolution:
+
+- 3440 x 1440: [`flareui-profile.txt`](flareui-profile.txt).
+- 2560 x 1440: [`flareui-profile-2560.txt`](flareui-profile-2560.txt).
  
 To import it:
  
-1. Open the file and copy its entire contents.
+1. Open the file for your resolution and copy its entire contents.
 2. Open the FlareUI settings (`/fui`).
 3. Go to the profiles section and click **Import**.
 4. Paste the string and name the profile exactly `SadSeagull` (case sensitive).

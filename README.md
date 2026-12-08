@@ -14,6 +14,8 @@
     - [DynamicCam Profile](#dynamiccam-profile)
 - [Updating](#updating)
 - [Screenshots](#screenshots)
+    - [3440 x 1440](#3440-x-1440)
+    - [2560 x 1440](#2560-x-1440)
 - [Credits](#credits)
 - [License](#license)
 

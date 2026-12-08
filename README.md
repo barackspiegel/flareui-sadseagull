@@ -42,20 +42,18 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
 This UI is designed primarily for the `3440 x 1440` resolution, but also supports `2560 x 1440` and `1920 x 1080`. I mainly play the **Warrior** class, so the cooldown manager will need to be configured for other classes.
 
 ## Addon List
- 
-| Addon | Purpose |
-| --- | --- |
-| [**FlareUI**](https://www.curseforge.com/wow/addons/flareui) | **Main UI addon** |
-| [Auctionator](https://www.curseforge.com/wow/addons/auctionator) | Auction house improvements and item price tracking |
-| [CozyFire](https://www.curseforge.com/wow/addons/cozyfire) | Marks campfires on the map and adds tooltips for the buffs they give |
-| [Forever World Map](https://www.curseforge.com/wow/addons/forever-simple-world-map) | Improved world map |
-| [SharedMedia Additional Fonts](https://www.curseforge.com/wow/addons/shared-media-additional-fonts) | Adds additional fonts for use by other addons |
-| [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) | Dynamic camera settings and situations |
-| [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui) | Quest and NPC dialogue window |
-| [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal) | Dungeon quests, bosses, and loot reference |
-| [Forever Leveling BiS](https://www.curseforge.com/wow/addons/forever-leveling-bis) | Best-in-slot gear suggestions while leveling |
-| [Spoken](https://www.curseforge.com/wow/addons/spoken) | Voiced quest dialogue, gossip, zone lore, and books |
-| [What's Training?](https://www.curseforge.com/wow/addons/whats-training) | Shows which abilities are available at your class trainer |
+
+- [**FlareUI**](https://www.curseforge.com/wow/addons/flareui)
+- [Auctionator](https://www.curseforge.com/wow/addons/auctionator)
+- [CozyFire](https://www.curseforge.com/wow/addons/cozyfire)
+- [Forever World Map](https://www.curseforge.com/wow/addons/forever-simple-world-map)
+- [SharedMedia Additional Fonts](https://www.curseforge.com/wow/addons/shared-media-additional-fonts)
+- [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam)
+- [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui)
+- [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal)
+- [Forever Leveling BiS](https://www.curseforge.com/wow/addons/forever-leveling-bis)
+- [Spoken](https://www.curseforge.com/wow/addons/spoken)
+- [What's Training?](https://www.curseforge.com/wow/addons/whats-training)
  
 ## Installation
  

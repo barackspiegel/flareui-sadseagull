@@ -13,8 +13,8 @@ Details on my personal UI setup in World of Warcraft: Forever, built for maximum
     - [FlareUI Profile](#flareui-profile)
     - [Set Interface Scale](#set-interface-scale)
     - [DynamicCam Profile](#dynamiccam-profile)
-- [Screenshots](#screenshots)
 - [Updating](#updating)
+- [Screenshots](#screenshots)
 - [Credits](#credits)
 - [License](#license)
 
@@ -119,6 +119,10 @@ Optionally, to import my DynamicCam settings:
 2. Edit line 14 and replace `YOUR_CHARACTER_NAME` with the name of your character.
 3. Save the changes and then place the file in the `World of Warcraft\_forever_\WTF\Account\<ACCOUNT NAME>\SavedVariables\` directory.
 
+## Updating
+ 
+When this repository is updated, re-import the latest Edit Mode layout and FlareUI profile strings from the text files in this repository. Importing over an existing profile will overwrite your changes, so export your current profiles first if you want to keep them.
+
 ## Screenshots 
 
 ### (3440 x 1440)
@@ -168,10 +172,6 @@ Optionally, to import my DynamicCam settings:
 ### Edit Mode
  
 ![Edit Mode](screenshots/edit-mode-2560.png)
- 
-## Updating
- 
-When this repository is updated, re-import the latest Edit Mode layout and FlareUI profile strings from the text files in this repository. Importing over an existing profile will overwrite your changes, so export your current profiles first if you want to keep them.
  
 ## Credits
  

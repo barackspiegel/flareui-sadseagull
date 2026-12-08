@@ -5,18 +5,20 @@ Details on my personal UI setup in World of Warcraft: Forever, built for maximum
  
 ## Table of Contents
  
-- [Requirements](#requirements)
+- [About the Design](#about-the-design)
+- [Support](#support)
 - [Addon List](#addon-list)
 - [Installation](#installation)
-- [Blizzard UI Layout](#blizzard-ui-layout)
-- [FlareUI Profile](#flareui-profile)
-- [DynamicCam Profile](#dynamiccam-profile)
+    - [Blizzard UI Layout](#blizzard-ui-layout)
+    - [FlareUI Profile](#flareui-profile)
+    - [Set Interface Scale](#set-interface-scale)
+    - [DynamicCam Profile](#dynamiccam-profile)
 - [Screenshots](#screenshots)
 - [Updating](#updating)
 - [Credits](#credits)
 - [License](#license)
 
-## Immersion-First Design
+## About the Design
  
 This UI is built for maximum immersion in Forever's world. It does this mainly by fading out most of the interface depending on the situation, so the screen stays clear unless you need something.
  
@@ -31,27 +33,19 @@ The minimap, micro menu, and buffs are **always visible**. Everything else fades
 | Cooldown manager | In combat |
 | Quest tracker and XP bar | You're not in a capital city |
  
-Any element that can fade out can be seen immediately by **mousing over** it.
- 
-Elements that fade out and aren't directly related to combat do so gradually, fading out and back in smoothly instead of sharply popping in and out. They also have a short delay before the fadeout begins.
+Any element that can fade out can be seen immediately by **mousing over** it. Elements that fade out and aren't directly related to combat do so gradually, fading out and back in smoothly instead of sharply popping in and out. They also have a short delay before the fadeout begins.
  
 Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialogue UI](https://www.curseforge.com/wow/addons/dialogueui), these settings encourage a slower-paced, more traditional RPG way of playing WoW.
 
-## Requirements
- 
-| Setting | Value |
-| --- | --- |
-| **Resolutions** | `3440 x 1440, `2560 x 1440`, and `1920 x 1080` |
-| **Primary class** | Warrior |
+## Support
 
-> This UI is designed around the resolutions listed above and uses the `Pixel Perfect` UI scale setting in FlareUI. On other resolutions or aspect ratios, frame positions will likely need adjusting.
-> **Class note:** This UI is primarily configured for the **Warrior** class. The cooldown manager will need to be configured for other classes.
- 
+This UI is designed primarily for the `3440 x 1440` resolution, but also supports `2560 x 1440` and `1920 x 1080`. I mainly play the **Warrior** class, so the cooldown manager will need to be configured for other classes.
+
 ## Addon List
  
 | Addon | Purpose |
 | --- | --- |
-| [**FlareUI**](https://www.curseforge.com/wow/addons/flareui) | **Main UI addon** (profile must be named `Default`) |
+| [**FlareUI**](https://www.curseforge.com/wow/addons/flareui) | **Main UI addon** |
 | [Auctionator](https://www.curseforge.com/wow/addons/auctionator) | Auction house improvements and item price tracking |
 | [CozyFire](https://www.curseforge.com/wow/addons/cozyfire) | Marks campfires on the map and adds tooltips for the buffs they give |
 | [Forever World Map](https://www.curseforge.com/wow/addons/forever-simple-world-map) | Improved world map |
@@ -66,8 +60,8 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
 ## Installation
  
 1. **Install all addons** from the [Addon List](#addon-list) above. You can use an addon manager such as [WoWUp](https://wowup.io/), or install them manually into your `Interface/AddOns/` folder.
-2. **Import the Blizzard Edit Mode layout** (see [Blizzard UI Layout](#blizzard-ui-layout)).
-3. **Import the FlareUI profile** (see [FlareUI Profile](#flareui-profile)).
+2. [**Import the Blizzard Edit Mode layout**](#blizzard-ui-layout) for your resolution.
+3. [**Import the FlareUI profile**](#flareui-profile) for your resolution.
 
 ## Blizzard UI Layout
 
@@ -75,7 +69,7 @@ The Blizzard Edit Mode layout used by this setup is titled according to its reso
  
 The layout strings are stored in this repository: 
 
-- 3440 x 1440: [`blizzard-edit-mode-layout.txt`](blizzard-edit-mode-layout.txt).
+- 3440 x 1440: [`blizzard-edit-mode-layout-3440.txt`](blizzard-edit-mode-layout-3440.txt).
 - 2560 x 1440: [`blizzard-edit-mode-layout-2560x1440.txt`](blizzard-edit-mode-layout-2560x1440.txt).
 - 1920 x 1080: [`blizzard-edit-mode-layout-1920x1080.txt`](blizzard-edit-mode-layout-1920x1080.txt).
  
@@ -93,12 +87,12 @@ If you'd rather keep your existing layout, you can **rename it** to one of the a
  
 ## FlareUI Profile
  
-[FlareUI](https://www.curseforge.com/wow/addons/flareui) is the main addon that drives this UI. The FlareUI profile used by this setup is titled **`Default`**.
+[FlareUI](https://www.curseforge.com/wow/addons/flareui) is the main addon that drives this UI. The FlareUI profile used by this setup is titled **`Sadseagull`**.
  
 The profile strings are stored in this repository for each resolution:
 
-- 3440 x 1440: [`flareui-profile.txt`](flareui-profile.txt).
-- 2560 x 1440: [`flareui-profile-2560.txt`](flareui-profile-2560.txt).
+- [3440 x 1440](flareui-profile-3440.txt)
+- [2560 x 1440](flareui-profile-2560.txt)
  
 To import it:
  
@@ -111,9 +105,17 @@ If you already have a profile, you can **rename it to `SadSeagull`** instead, bu
  
 > If the profile name doesn't match, FlareUI may not load these settings and could fall back to its own defaults.
 
+## Set Interface Scale
+
+In World of Warcraft:
+
+1. Type `/fui` to access FlareUI's settings menu.
+2. Navigate to `General > Interface`.
+3. Change `UI Scale` to `Pixel Perfect`.
+
 ## DynamicCam Profile
 
-To import my DynamicCam settings:
+Optionally, to import my DynamicCam settings:
 
 1. Download the [`DynamicCam.lua`](DynamicCam.lua) file from this repository.
 2. Edit line 14 and replace `YOUR_CHARACTER_NAME` with the name of your character.

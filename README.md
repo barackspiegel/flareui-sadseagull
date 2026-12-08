@@ -1,5 +1,4 @@
-# SadSeagull's UI
-Details on my personal UI setup in World of Warcraft: Forever, built for maximum immersion and ease of use.
+![Logo](logo-text.png)
  
 ![Hero](/screenshots/3440x1440/hero-3440.png)
  

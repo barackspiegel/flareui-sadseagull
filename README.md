@@ -153,6 +153,10 @@ To import my DynamicCam settings:
 
 ### (2560 x 1440)
 
+### Out of Combat / Open World
+ 
+![Town](screenshots/open-world-2560.png)
+
 ### Town / Rest Area
  
 ![Town](screenshots/town-2560.png)

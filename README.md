@@ -69,9 +69,9 @@ The Blizzard Edit Mode layout used by this setup is titled according to its reso
  
 The layout strings are stored in this repository: 
 
-- 3440 x 1440: [`blizzard-edit-mode-layout-3440.txt`](blizzard-edit-mode-layout-3440.txt).
-- 2560 x 1440: [`blizzard-edit-mode-layout-2560x1440.txt`](blizzard-edit-mode-layout-2560x1440.txt).
-- 1920 x 1080: [`blizzard-edit-mode-layout-1920x1080.txt`](blizzard-edit-mode-layout-1920x1080.txt).
+- [3440 x 1440](/resolutions/3440x1440/blizzard-edit-mode-layout-3440.txt)
+- [2560 x 1440](/resolutions/2560x1440/blizzard-edit-mode-layout-2560x1440.txt)
+- [1920 x 1080](/resolutions/1920x1080/blizzard-edit-mode-layout-1920x1080.txt)
  
 To import it:
  
@@ -91,8 +91,8 @@ If you'd rather keep your existing layout, you can **rename it** to one of the a
  
 The profile strings are stored in this repository for each resolution:
 
-- [3440 x 1440](flareui-profile-3440.txt)
-- [2560 x 1440](flareui-profile-2560.txt)
+- [3440 x 1440](/resolutions/3440x1440/flareui-profile-3440.txt)
+- [2560 x 1440](/resolutions/2560x1440/blizzard-edit-mode-layout-2560x1440.txt)
  
 To import it:
  

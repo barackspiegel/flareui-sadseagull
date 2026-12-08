@@ -14,8 +14,8 @@
     - [DynamicCam Profile](#dynamiccam-profile)
 - [Updating](#updating)
 - [Screenshots](#screenshots)
-    - [3440 x 1440](#3440-x-1440)
-    - [2560 x 1440](#2560-x-1440)
+    - [3440 x 1440](#ultrawide-1440p-3440-x-1440)
+    - [2560 x 1440](#1440p-2560-x-1440)
 - [Credits](#credits)
 - [License](#license)
 
@@ -126,9 +126,9 @@ When this repository is updated, re-import the latest Edit Mode layout and Flare
 
 ## Screenshots 
 
-### (3440 x 1440)
+### Ultrawide 1440p (3440 x 1440)
 
-### Out of Combat / Open World
+### Open World
  
 ![Open World](/screenshots/3440x1440/open-world-3440.png)
  
@@ -136,11 +136,11 @@ When this repository is updated, re-import the latest Edit Mode layout and Flare
  
 ![Combat](/screenshots/3440x1440/combat-3440.png)
 
-### City Interior
+### Rest Area Interior
  
 ![City Interior](/screenshots/3440x1440/city-interior-3440.png)
 
-### Town / Rest Area
+### Town
  
 ![Town](/screenshots/3440x1440/town-3440.png)
 
@@ -156,9 +156,9 @@ When this repository is updated, re-import the latest Edit Mode layout and Flare
  
 ![Edit Mode](/screenshots/3440x1440/edit-mode-3440.png)
 
-### (2560 x 1440)
+### 1440p (2560 x 1440)
 
-### Out of Combat / Open World
+### Open World
  
 ![Town](/screenshots/2560x1440/open-world-2560.png)
 
@@ -166,7 +166,7 @@ When this repository is updated, re-import the latest Edit Mode layout and Flare
  
 ![Combat](/screenshots/2560x1440/combat-2560.png)
 
-### Town / Rest Area
+### Town
  
 ![Town](/screenshots/2560x1440/town-2560.png)
 

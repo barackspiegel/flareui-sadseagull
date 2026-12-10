@@ -78,6 +78,7 @@ To import it:
 2. Open the game menu (`Esc`) and choose **Edit Mode**.
 3. Open the layout dropdown and choose **Import**.
 4. Paste the string and name the layout exactly according to your resolution (case sensitive):
+
 - 3440 x 1440: `SadSeagull - 3440x1440`.
 - 2560 x 1440: `SadSeagull - 2560x1440`.
 - 1920 x 1080: `SadSeagull - 1920x1080`.
@@ -86,9 +87,7 @@ If you'd rather keep your existing layout, you can **rename it** to one of the a
  
 ## FlareUI Profile
  
-[FlareUI](https://www.curseforge.com/wow/addons/flareui) is the main addon that drives this UI. The FlareUI profile used by this setup is titled **`Sadseagull`**.
- 
-The profile strings are stored in this repository for each resolution:
+The profile strings for [FlareUI](https://www.curseforge.com/wow/addons/flareui) are stored in this repository for each resolution:
 
 - [3440 x 1440](/resolutions/3440x1440/flareui-profile-3440.txt)
 - [2560 x 1440](/resolutions/2560x1440/blizzard-edit-mode-layout-2560x1440.txt)

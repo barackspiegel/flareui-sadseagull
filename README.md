@@ -40,7 +40,7 @@ Together with [Spoken](https://www.curseforge.com/wow/addons/spoken) and [Dialog
 
 ## Support
 
-This UI is designed primarily for the `3440 x 1440` resolution, but also supports `2560 x 1440` and `1920 x 1080`. I mainly play the **Warrior** class, so the cooldown manager will need to be configured for other classes.
+This UI is designed primarily for `3440 x 1440` with a FoV of `75`, but `2560 x 1440` and `1920 x 1080` are also supported. I primarily play **Warrior**, so the cooldown manager will need to be configured for other classes.
 
 ## Addon List
 

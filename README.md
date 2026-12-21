@@ -61,6 +61,7 @@ This UI is designed primarily for `3440 x 1440` with a FoV of `75`, but `2560 x 
 1. **Install all addons** from the [Addon List](#addon-list) above. You can use an addon manager such as [WoWUp](https://wowup.io/), or install them manually into your `Interface/AddOns/` folder.
 2. [**Import the Blizzard Edit Mode layout**](#blizzard-ui-layout) for your resolution.
 3. [**Import the FlareUI profile**](#flareui-profile) for your resolution.
+4. [**Set FlareUI's interface scale to `Pixel Perfect`**](#set-interface-scale).
 
 ## Blizzard UI Layout
 
